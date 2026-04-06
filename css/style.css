@@ -1,0 +1,15 @@
+body{
+    background-color: cornflowerblue;
+}
+
+.container{
+    background-color: powderblue;
+    padding: 1%;
+    text-align: justify;
+}
+
+.container-fluid{
+    background-color: rgb(180, 176, 230);
+    padding: 1%;
+    text-align: justify;
+}
